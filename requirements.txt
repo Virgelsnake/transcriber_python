@@ -1,0 +1,4 @@
+Flask
+openai-whisper
+fpdf2
+python-docx
